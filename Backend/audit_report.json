@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T20:37:53.850323+00:00",
+  "timestamp": "2026-12-10T10:19:02.541866+00:00",
   "status": "PASS",
   "checks": [
     {
@@ -56,169 +56,169 @@
   },
   "details_per_currency": {
     "EUR": {
-      "rate": 0.9194,
+      "rate": 0.9196,
       "bounds_status": "PASS",
       "ecb_rate": 0.9191,
-      "ecb_deviation_pct": 0.03
-    },
-    "GBP": {
-      "rate": 0.7671,
-      "bounds_status": "PASS",
-      "ecb_rate": 0.7665,
-      "ecb_deviation_pct": 0.08
-    },
-    "JPY": {
-      "rate": 161.236,
-      "bounds_status": "PASS",
-      "ecb_rate": 161.1949,
-      "ecb_deviation_pct": 0.03
-    },
-    "CAD": {
-      "rate": 1.4314,
-      "bounds_status": "PASS",
-      "ecb_rate": 1.4238,
-      "ecb_deviation_pct": 0.53
-    },
-    "AUD": {
-      "rate": 1.5203,
-      "bounds_status": "PASS",
-      "ecb_rate": 1.5172,
-      "ecb_deviation_pct": 0.21
-    },
-    "CNY": {
-      "rate": 6.6734,
-      "bounds_status": "PASS",
-      "ecb_rate": 6.6744,
-      "ecb_deviation_pct": 0.01
-    },
-    "CHF": {
-      "rate": 0.8546,
-      "bounds_status": "PASS",
-      "ecb_rate": 0.8551,
       "ecb_deviation_pct": 0.05
     },
-    "HKD": {
-      "rate": 7.8279,
+    "GBP": {
+      "rate": 0.7666,
       "bounds_status": "PASS",
-      "ecb_rate": 7.8276,
-      "ecb_deviation_pct": 0.0
-    },
-    "SGD": {
-      "rate": 1.2929,
-      "bounds_status": "PASS",
-      "ecb_rate": 1.2926,
+      "ecb_rate": 0.7665,
       "ecb_deviation_pct": 0.02
     },
-    "SEK": {
-      "rate": 10.3586,
+    "JPY": {
+      "rate": 161.074,
       "bounds_status": "PASS",
-      "ecb_rate": 10.3336,
-      "ecb_deviation_pct": 0.24
+      "ecb_rate": 161.1949,
+      "ecb_deviation_pct": 0.07
     },
-    "KRW": {
-      "rate": 1320.45,
+    "CAD": {
+      "rate": 1.4312,
       "bounds_status": "PASS",
-      "ecb_rate": 1319.4118,
-      "ecb_deviation_pct": 0.08
+      "ecb_rate": 1.4238,
+      "ecb_deviation_pct": 0.52
     },
-    "NOK": {
-      "rate": 9.8507,
+    "AUD": {
+      "rate": 1.5176,
       "bounds_status": "PASS",
-      "ecb_rate": 9.8373,
-      "ecb_deviation_pct": 0.14
+      "ecb_rate": 1.5172,
+      "ecb_deviation_pct": 0.03
     },
-    "NZD": {
-      "rate": 1.8444,
+    "CNY": {
+      "rate": 6.672,
       "bounds_status": "PASS",
-      "ecb_rate": 1.8416,
-      "ecb_deviation_pct": 0.15
+      "ecb_rate": 6.6744,
+      "ecb_deviation_pct": 0.04
     },
-    "INR": {
-      "rate": 92.427,
+    "CHF": {
+      "rate": 0.8577,
       "bounds_status": "PASS",
-      "ecb_rate": 92.4986,
-      "ecb_deviation_pct": 0.08
+      "ecb_rate": 0.8551,
+      "ecb_deviation_pct": 0.31
     },
-    "MXN": {
-      "rate": 19.8082,
+    "HKD": {
+      "rate": 7.8319,
       "bounds_status": "PASS",
-      "ecb_rate": 19.7963,
+      "ecb_rate": 7.8276,
       "ecb_deviation_pct": 0.06
     },
+    "SGD": {
+      "rate": 1.2923,
+      "bounds_status": "PASS",
+      "ecb_rate": 1.2926,
+      "ecb_deviation_pct": 0.03
+    },
+    "SEK": {
+      "rate": 10.372,
+      "bounds_status": "PASS",
+      "ecb_rate": 10.3336,
+      "ecb_deviation_pct": 0.37
+    },
+    "KRW": {
+      "rate": 1320.97,
+      "bounds_status": "PASS",
+      "ecb_rate": 1319.4118,
+      "ecb_deviation_pct": 0.12
+    },
+    "NOK": {
+      "rate": 9.799,
+      "bounds_status": "PASS",
+      "ecb_rate": 9.8373,
+      "ecb_deviation_pct": 0.39
+    },
+    "NZD": {
+      "rate": 1.845,
+      "bounds_status": "PASS",
+      "ecb_rate": 1.8416,
+      "ecb_deviation_pct": 0.18
+    },
+    "INR": {
+      "rate": 92.76,
+      "bounds_status": "PASS",
+      "ecb_rate": 92.4986,
+      "ecb_deviation_pct": 0.28
+    },
+    "MXN": {
+      "rate": 19.7718,
+      "bounds_status": "PASS",
+      "ecb_rate": 19.7963,
+      "ecb_deviation_pct": 0.12
+    },
     "TWD": {
-      "rate": 33.056,
+      "rate": 33.042,
       "bounds_status": "PASS"
     },
     "ZAR": {
-      "rate": 17.4215,
+      "rate": 17.415,
       "bounds_status": "PASS",
       "ecb_rate": 17.3988,
-      "ecb_deviation_pct": 0.13
-    },
-    "BRL": {
-      "rate": 5.6944,
-      "bounds_status": "PASS",
-      "ecb_rate": 5.6887,
-      "ecb_deviation_pct": 0.1
-    },
-    "DKK": {
-      "rate": 6.8757,
-      "bounds_status": "PASS",
-      "ecb_rate": 6.8697,
       "ecb_deviation_pct": 0.09
     },
-    "PLN": {
-      "rate": 4.0905,
+    "BRL": {
+      "rate": 5.6842,
       "bounds_status": "PASS",
-      "ecb_rate": 4.0899,
-      "ecb_deviation_pct": 0.01
+      "ecb_rate": 5.6887,
+      "ecb_deviation_pct": 0.08
     },
-    "THB": {
-      "rate": 33.87,
+    "DKK": {
+      "rate": 6.8747,
       "bounds_status": "PASS",
-      "ecb_rate": 33.8796,
-      "ecb_deviation_pct": 0.03
-    },
-    "IDR": {
-      "rate": 18288.0,
-      "bounds_status": "PASS",
-      "ecb_rate": 18375.3493,
-      "ecb_deviation_pct": 0.48
-    },
-    "HUF": {
-      "rate": 338.23,
-      "bounds_status": "PASS",
-      "ecb_rate": 338.3088,
-      "ecb_deviation_pct": 0.02
-    },
-    "CZK": {
-      "rate": 22.492,
-      "bounds_status": "PASS",
-      "ecb_rate": 22.4752,
+      "ecb_rate": 6.8697,
       "ecb_deviation_pct": 0.07
     },
+    "PLN": {
+      "rate": 4.0933,
+      "bounds_status": "PASS",
+      "ecb_rate": 4.0899,
+      "ecb_deviation_pct": 0.08
+    },
+    "THB": {
+      "rate": 33.86,
+      "bounds_status": "PASS",
+      "ecb_rate": 33.8796,
+      "ecb_deviation_pct": 0.06
+    },
+    "IDR": {
+      "rate": 18365.0,
+      "bounds_status": "PASS",
+      "ecb_rate": 18375.3493,
+      "ecb_deviation_pct": 0.06
+    },
+    "HUF": {
+      "rate": 337.89,
+      "bounds_status": "PASS",
+      "ecb_rate": 338.3088,
+      "ecb_deviation_pct": 0.12
+    },
+    "CZK": {
+      "rate": 22.4871,
+      "bounds_status": "PASS",
+      "ecb_rate": 22.4752,
+      "ecb_deviation_pct": 0.05
+    },
     "ILS": {
-      "rate": 3.2816,
+      "rate": 3.2868,
       "bounds_status": "PASS",
       "ecb_rate": 3.2767,
-      "ecb_deviation_pct": 0.15
+      "ecb_deviation_pct": 0.31
     },
     "CLP": {
-      "rate": 1022.35,
+      "rate": 1027.71,
       "bounds_status": "PASS"
     },
     "PHP": {
-      "rate": 64.065,
+      "rate": 64.064,
       "bounds_status": "PASS",
       "ecb_rate": 64.1608,
       "ecb_deviation_pct": 0.15
     },
     "AED": {
-      "rate": 3.6729,
+      "rate": 3.673,
       "bounds_status": "PASS"
     },
     "COP": {
-      "rate": 3497.49,
+      "rate": 3480.78,
       "bounds_status": "PASS"
     },
     "SAR": {
@@ -226,19 +226,19 @@
       "bounds_status": "PASS"
     },
     "MYR": {
-      "rate": 4.13,
+      "rate": 4.1445,
       "bounds_status": "PASS",
       "ecb_rate": 4.1335,
-      "ecb_deviation_pct": 0.08
+      "ecb_deviation_pct": 0.27
     },
     "RON": {
-      "rate": 4.9147,
+      "rate": 4.9201,
       "bounds_status": "PASS",
       "ecb_rate": 4.9164,
-      "ecb_deviation_pct": 0.03
+      "ecb_deviation_pct": 0.08
     },
     "MAD": {
-      "rate": 10.124,
+      "rate": 10.1388,
       "bounds_status": "PASS"
     }
   }
