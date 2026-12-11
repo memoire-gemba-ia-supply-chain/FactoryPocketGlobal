@@ -1,52 +1,52 @@
 {
-  "last_update": "2026-12-10T10:19:02.314642+00:00",
+  "last_update": "2026-12-11T05:45:38.744891+00:00",
   "totalItems": 31,
   "indices": [
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7258.0698,
-      "trend": 0.01,
+      "price": 7046.5698,
+      "trend": -2.91,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 50735.1719,
-      "trend": -0.01,
+      "price": 49148.5898,
+      "trend": -3.13,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "^IXIC",
       "name": "Nasdaq",
-      "price": 24063.3809,
-      "trend": 0.16,
+      "price": 23334.3398,
+      "trend": -3.03,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "^STOXX50E",
       "name": "Euro Stoxx 50",
-      "price": 6175.4502,
-      "trend": -0.56,
+      "price": 6120.96,
+      "trend": -1.44,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "^FTSE",
       "name": "FTSE 100",
-      "price": 10937.6201,
-      "trend": -0.37,
+      "price": 10877.2998,
+      "trend": -0.92,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 59814.0391,
-      "trend": 0.77,
+      "price": 57809.4492,
+      "trend": -3.35,
       "currency": null,
       "unit": "pts"
     }
@@ -55,64 +55,64 @@
     {
       "ticker": "EURUSD=X",
       "name": "EUR / USD",
-      "price": 1.0874,
-      "trend": 0.08,
+      "price": 1.0776,
+      "trend": -1.07,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDJPY=X",
       "name": "USD / JPY",
-      "price": 161.077,
-      "trend": 0.21,
+      "price": 161.545,
+      "trend": 0.28,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "GBPUSD=X",
       "name": "GBP / USD",
-      "price": 1.3044,
-      "trend": 0.22,
+      "price": 1.2908,
+      "trend": -1.09,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "USDCNY=X",
       "name": "USD / CNY",
-      "price": 6.672,
-      "trend": -0.03,
+      "price": 6.6804,
+      "trend": 0.1,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "DX-Y.NYB",
       "name": "US Dollar Index",
-      "price": 104.812,
-      "trend": 0.15,
+      "price": 105.62,
+      "trend": -0.05,
       "currency": null,
       "unit": "pts"
     },
     {
       "ticker": "USDMAD=X",
       "name": "USD / MAD",
-      "price": 10.1385,
-      "trend": -0.16,
+      "price": 10.1593,
+      "trend": 3.6,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "EURMAD=X",
       "name": "EUR / MAD",
-      "price": 11.005,
-      "trend": 2.92,
+      "price": 10.934,
+      "trend": 2.58,
       "currency": null,
       "unit": null
     },
     {
       "ticker": "GBPMAD=X",
       "name": "GBP / MAD",
-      "price": 13.207,
-      "trend": 3.13,
+      "price": 13.103,
+      "trend": 2.53,
       "currency": null,
       "unit": null
     }
@@ -121,40 +121,40 @@
     {
       "ticker": "BZ=F",
       "name": "Brent Crude",
-      "price": 90.28,
-      "trend": 0.65,
+      "price": 87.71,
+      "trend": -2.74,
       "currency": "USD",
       "unit": "USD/bbl"
     },
     {
       "ticker": "CL=F",
       "name": "WTI Crude",
-      "price": 82.42,
-      "trend": 0.5,
+      "price": 79.55,
+      "trend": -2.88,
       "currency": "USD",
       "unit": "USD/bbl"
     },
     {
       "ticker": "NG=F",
       "name": "Natural Gas",
-      "price": 3.643,
-      "trend": -0.14,
+      "price": 4.035,
+      "trend": 1.53,
       "currency": "USD",
       "unit": "USD/MMBtu"
     },
     {
       "ticker": "HO=F",
       "name": "Heating Oil",
-      "price": 3.3872,
-      "trend": 0.55,
+      "price": 3.2571,
+      "trend": -2.78,
       "currency": "USD",
       "unit": "USD/gal"
     },
     {
       "ticker": "RB=F",
       "name": "Gasoline (RBOB)",
-      "price": 2.4875,
-      "trend": -0.08,
+      "price": 2.4262,
+      "trend": -2.11,
       "currency": "USD",
       "unit": "USD/gal"
     }
@@ -163,48 +163,48 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3791.1001,
-      "trend": -0.28,
+      "price": 3677.0,
+      "trend": -1.84,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "SI=F",
       "name": "Silver",
-      "price": 45.41,
-      "trend": -0.13,
+      "price": 42.87,
+      "trend": -2.35,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "HG=F",
       "name": "Copper",
-      "price": 5.617,
-      "trend": 0.69,
+      "price": 5.4995,
+      "trend": 0.45,
       "currency": "USD",
       "unit": "USD/lb"
     },
     {
       "ticker": "ALI=F",
       "name": "Aluminium",
-      "price": 2787.25,
-      "trend": -3.46,
+      "price": 2875.75,
+      "trend": -0.39,
       "currency": "USD",
       "unit": "USD/t"
     },
     {
       "ticker": "PL=F",
       "name": "Platinum",
-      "price": 1333.7,
-      "trend": -1.62,
+      "price": 1270.3,
+      "trend": -2.52,
       "currency": "USD",
       "unit": "USD/oz"
     },
     {
       "ticker": "PA=F",
       "name": "Palladium",
-      "price": 921.5,
-      "trend": -0.22,
+      "price": 880.5,
+      "trend": -2.24,
       "currency": "USD",
       "unit": "USD/oz"
     }
@@ -213,87 +213,87 @@
     {
       "ticker": "SB=F",
       "name": "Sugar #11",
-      "price": 17.56,
-      "trend": -0.79,
+      "price": 17.45,
+      "trend": -1.41,
       "currency": null,
       "unit": "¢/lb"
     },
     {
       "ticker": "KC=F",
       "name": "Coffee",
-      "price": 278.75,
-      "trend": 1.86,
+      "price": 279.55,
+      "trend": 0.29,
       "currency": null,
       "unit": "¢/lb"
     },
     {
       "ticker": "CT=F",
       "name": "Cotton #2",
-      "price": 91.28,
-      "trend": 0.11,
+      "price": 88.83,
+      "trend": -2.69,
       "currency": null,
       "unit": "¢/lb"
     },
     {
       "ticker": "ZW=F",
       "name": "Wheat",
-      "price": 573.75,
-      "trend": 6.35,
+      "price": 557.0,
+      "trend": 2.96,
       "currency": null,
       "unit": "¢/bu"
     },
     {
       "ticker": "ZC=F",
       "name": "Corn",
-      "price": 453.25,
-      "trend": 3.19,
+      "price": 443.0,
+      "trend": 2.61,
       "currency": null,
       "unit": "¢/bu"
     },
     {
       "ticker": "ZS=F",
       "name": "Soybeans",
-      "price": 1270.5,
-      "trend": 0.08,
+      "price": 1264.0,
+      "trend": -0.63,
       "currency": null,
       "unit": "¢/bu"
     }
   ],
   "rates": {
     "USD": 1.0,
-    "EUR": 0.9196,
-    "GBP": 0.7666,
-    "JPY": 161.074,
-    "CAD": 1.4312,
-    "AUD": 1.5176,
-    "CNY": 6.672,
-    "CHF": 0.8577,
-    "HKD": 7.8319,
-    "SGD": 1.2923,
-    "SEK": 10.372,
-    "KRW": 1320.97,
-    "NOK": 9.799,
-    "NZD": 1.845,
-    "INR": 92.76,
-    "MXN": 19.7718,
-    "TWD": 33.042,
-    "ZAR": 17.415,
-    "BRL": 5.6842,
-    "DKK": 6.8747,
-    "PLN": 4.0933,
-    "THB": 33.86,
-    "IDR": 18365.0,
-    "HUF": 337.89,
-    "CZK": 22.4871,
-    "ILS": 3.2868,
-    "CLP": 1027.71,
-    "PHP": 64.064,
-    "AED": 3.673,
-    "COP": 3480.78,
-    "SAR": 3.7545,
-    "MYR": 4.1445,
-    "RON": 4.9201,
-    "MAD": 10.1388
+    "EUR": 0.928,
+    "GBP": 0.7747,
+    "JPY": 161.551,
+    "CAD": 1.4407,
+    "AUD": 1.5408,
+    "CNY": 6.6804,
+    "CHF": 0.8645,
+    "HKD": 7.8304,
+    "SGD": 1.2982,
+    "SEK": 10.4845,
+    "KRW": 1330.7,
+    "NOK": 9.9562,
+    "NZD": 1.8672,
+    "INR": 92.6325,
+    "MXN": 20.073,
+    "TWD": 33.086,
+    "ZAR": 17.6676,
+    "BRL": 5.7779,
+    "DKK": 6.9375,
+    "PLN": 4.1628,
+    "THB": 34.01,
+    "IDR": 18420.0,
+    "HUF": 342.562,
+    "CZK": 22.742,
+    "ILS": 3.3323,
+    "CLP": 1022.76,
+    "PHP": 64.104,
+    "AED": 3.6727,
+    "COP": 3531.01,
+    "SAR": 3.7535,
+    "MYR": 4.173,
+    "RON": 4.9057,
+    "MAD": 10.1593
   },
   "exchanger_audit": {
     "total_requested": 33,
