@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T04:56:37.474501+00:00",
+  "timestamp": "2026-12-19T11:53:19.937203+00:00",
   "status": "PASS",
   "checks": [
     {
@@ -56,16 +56,16 @@
   },
   "details_per_currency": {
     "EUR": {
-      "rate": 0.9319,
+      "rate": 0.9373,
       "bounds_status": "PASS",
       "ecb_rate": 0.9342,
-      "ecb_deviation_pct": 0.25
+      "ecb_deviation_pct": 0.33
     },
     "GBP": {
-      "rate": 0.7817,
+      "rate": 0.783,
       "bounds_status": "PASS",
       "ecb_rate": 0.7815,
-      "ecb_deviation_pct": 0.03
+      "ecb_deviation_pct": 0.2
     },
     "JPY": {
       "rate": 161.496,
@@ -74,10 +74,10 @@
       "ecb_deviation_pct": 0.0
     },
     "CAD": {
-      "rate": 1.4422,
+      "rate": 1.4423,
       "bounds_status": "PASS",
       "ecb_rate": 1.4437,
-      "ecb_deviation_pct": 0.1
+      "ecb_deviation_pct": 0.09
     },
     "AUD": {
       "rate": 1.5474,
@@ -98,7 +98,7 @@
       "ecb_deviation_pct": 0.16
     },
     "HKD": {
-      "rate": 7.8349,
+      "rate": 7.8352,
       "bounds_status": "PASS",
       "ecb_rate": 7.8352,
       "ecb_deviation_pct": 0.0
@@ -150,10 +150,10 @@
       "bounds_status": "PASS"
     },
     "ZAR": {
-      "rate": 17.7548,
+      "rate": 17.7238,
       "bounds_status": "PASS",
       "ecb_rate": 17.7201,
-      "ecb_deviation_pct": 0.2
+      "ecb_deviation_pct": 0.02
     },
     "BRL": {
       "rate": 5.6782,
